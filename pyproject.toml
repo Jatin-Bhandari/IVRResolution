@@ -5,15 +5,16 @@ description = "A simple telemetry-driven hybrid RAG demo for proactive IVR call 
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "openai>=1.68.0",
+    "google-adk>=2.0.0,<3.0.0",
+    "python-dotenv>=1.0.1",
 ]
-
-[project.scripts]
-ivr-resolve = "ivr_resolution.cli:main"
 
 [dependency-groups]
 dev = [
+    "pymupdf>=1.26.3",
+    "pypdf>=5.9.0",
     "pytest>=8.3.5",
+    "reportlab>=4.4.3,<5",
 ]
 
 [build-system]
@@ -24,5 +25,5 @@ build-backend = "hatchling.build"
 packages = ["src/ivr_resolution"]
 
 [tool.pytest.ini_options]
-pythonpath = ["src"]
+pythonpath = ["src", "."]
 testpaths = ["tests"]

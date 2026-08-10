@@ -5,8 +5,6 @@ import re
 from collections import Counter
 from collections.abc import Sequence
 
-from openai import OpenAI
-
 from .models import Document, SearchResult
 
 TOKEN_PATTERN = re.compile(r"[a-z0-9]+")
@@ -23,31 +21,17 @@ def cosine_similarity(left: Sequence[float], right: Sequence[float]) -> float:
     return numerator / (left_norm * right_norm) if left_norm and right_norm else 0.0
 
 
-class HybridRetriever:
-    """Small in-memory hybrid retriever: BM25-style lexical + OpenAI embeddings."""
+class SOPRetriever:
+    """Small in-memory BM25-style retriever for approved SOP content."""
 
     def __init__(
         self,
         documents: Sequence[Document],
-        client: OpenAI,
-        embedding_model: str = "text-embedding-3-small",
     ) -> None:
         self.documents = list(documents)
-        self.client = client
-        self.embedding_model = embedding_model
         self._document_tokens = [
             tokenize(f"{doc.title} {doc.category} {doc.content}") for doc in self.documents
         ]
-        self._document_embeddings: list[list[float]] | None = None
-
-    def _embed_documents(self) -> list[list[float]]:
-        if self._document_embeddings is None:
-            response = self.client.embeddings.create(
-                model=self.embedding_model,
-                input=[f"{doc.title}\n{doc.content}" for doc in self.documents],
-            )
-            self._document_embeddings = [item.embedding for item in response.data]
-        return self._document_embeddings
 
     def _lexical_scores(self, query: str) -> list[float]:
         query_terms = tokenize(query)
@@ -76,26 +60,14 @@ class HybridRetriever:
 
     def search(self, query: str) -> list[SearchResult]:
         lexical_scores = self._lexical_scores(query)
-        query_embedding = self.client.embeddings.create(
-            model=self.embedding_model,
-            input=[query],
-        ).data[0].embedding
-        semantic_scores = [
-            max(0.0, cosine_similarity(query_embedding, embedding))
-            for embedding in self._embed_documents()
-        ]
-
         ranked = [
             SearchResult(
                 document=document,
-                score=(0.4 * lexical) + (0.6 * semantic),
+                score=lexical,
                 lexical_score=lexical,
-                semantic_score=semantic,
+                semantic_score=0.0,
             )
-            for document, lexical, semantic in zip(
-                self.documents, lexical_scores, semantic_scores, strict=True
-            )
+            for document, lexical in zip(self.documents, lexical_scores, strict=True)
         ]
         ranked.sort(key=lambda result: result.score, reverse=True)
         return ranked[: self.dynamic_top_k(query, len(ranked))]
-

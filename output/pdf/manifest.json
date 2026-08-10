@@ -1,0 +1,25 @@
+{
+  "generated_on": "2026-08-11",
+  "document_count": 19,
+  "files": [
+    "output/pdf/uk-retail-banking-sop-handbook.pdf",
+    "output/pdf/business-impact-summary.pdf",
+    "output/pdf/sops/sop-card-001-block-a-lost-or-stolen-debit-card.pdf",
+    "output/pdf/sops/sop-card-002-card-declined-at-merchant.pdf",
+    "output/pdf/sops/sop-atm-001-cash-machine-withdrawal-not-received-but-account-debited.pdf",
+    "output/pdf/sops/sop-pay-001-duplicate-digital-payment-debit.pdf",
+    "output/pdf/sops/sop-access-001-online-banking-access-locked.pdf",
+    "output/pdf/sops/sop-kyc-001-update-address-and-kyc-details.pdf",
+    "output/pdf/sops/uk-current-001-current-account-overdraft-and-financial-difficulty.pdf",
+    "output/pdf/sops/uk-fraud-app-001-suspected-authorised-push-payment-scam.pdf",
+    "output/pdf/sops/uk-payment-001-faster-payment-sent-to-the-wrong-account.pdf",
+    "output/pdf/sops/uk-dd-001-direct-debit-amount-or-collection-disputed.pdf",
+    "output/pdf/sops/uk-savings-isa-001-cash-isa-withdrawal-and-allowance-impact.pdf",
+    "output/pdf/sops/uk-credit-001-credit-card-or-personal-loan-repayment-difficulty.pdf",
+    "output/pdf/sops/uk-mortgage-001-mortgage-payment-difficulty-or-expected-shortfall.pdf",
+    "output/pdf/sops/uk-complaint-001-register-and-acknowledge-a-formal-complaint.pdf",
+    "output/pdf/sops/uk-vulnerability-001-recognise-and-support-a-customer-in-vulnerable-circumstances.pdf",
+    "output/pdf/sops/uk-bereavement-001-notify-the-bank-that-a-customer-has-died.pdf",
+    "output/pdf/sops/uk-poa-001-attorney-or-authorised-third-party-needs-account-support.pdf"
+  ]
+}

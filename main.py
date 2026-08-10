@@ -1,8 +1,3 @@
-"""Convenience entry point for `uv run python main.py ...`."""
+"""Print the local ADK playground command."""
 
-from ivr_resolution.cli import main
-
-
-if __name__ == "__main__":
-    main()
-
+print("Run `uv run adk web` and open http://localhost:8000")

@@ -1,6 +1,7 @@
 # Python-generated files
 __pycache__/
 *.py[oc]
+.DS_Store
 build/
 dist/
 wheels/
@@ -9,4 +10,5 @@ wheels/
 # Virtual environments
 .venv
 .env
+.adk/
 data/telemetry.jsonl
