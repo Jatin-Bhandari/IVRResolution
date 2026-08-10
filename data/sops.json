@@ -1,0 +1,38 @@
+[
+  {
+    "id": "SOP-CARD-001",
+    "title": "Block a lost or stolen debit card",
+    "category": "cards",
+    "content": "Verify the customer using approved non-card credentials. Never ask for a PIN, OTP, password, or full card number. Immediately mark the card lost or stolen, confirm the last known transaction, and offer replacement delivery. Escalate disputed transactions to the fraud team."
+  },
+  {
+    "id": "SOP-CARD-002",
+    "title": "Card declined at merchant",
+    "category": "cards",
+    "content": "Confirm the card status, available balance, transaction amount, and domestic or international usage controls. Ask the customer to retry once after controls are corrected. If the decline persists, create a card-service case and provide its reference number."
+  },
+  {
+    "id": "SOP-ATM-001",
+    "title": "Cash-machine withdrawal not received but account debited",
+    "category": "cash machine",
+    "content": "Confirm the transaction date, approximate time, amount, and cash-machine location without collecting a PIN. Advise that automatic reversal can take up to five business days. Register a dispute immediately if that period has passed or the customer reports suspected fraud."
+  },
+  {
+    "id": "SOP-PAY-001",
+    "title": "Duplicate digital-payment debit",
+    "category": "payments",
+    "content": "Check whether both entries are posted rather than pending. A pending duplicate normally releases within seven calendar days. If both are posted, raise a duplicate-payment dispute, provide a case reference, and explain the investigation timeline."
+  },
+  {
+    "id": "SOP-ACCESS-001",
+    "title": "Online banking access locked",
+    "category": "digital banking",
+    "content": "Complete identity verification using approved questions. Direct the customer to the official password-reset journey. Never ask the customer to reveal a password or OTP. If self-service fails or the registered contact information is unavailable, transfer to digital-banking support."
+  },
+  {
+    "id": "SOP-KYC-001",
+    "title": "Update address and KYC details",
+    "category": "account maintenance",
+    "content": "Explain the accepted proof-of-address documents and direct the customer to secure document upload or a branch. Do not accept identity documents through email or chat. Confirm that review typically completes within two business days after valid documents are received."
+  }
+]
