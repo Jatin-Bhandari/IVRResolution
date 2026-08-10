@@ -7,6 +7,7 @@ class Document:
     title: str
     content: str
     category: str
+    source_url: str | None = None
 
 
 @dataclass(frozen=True)
@@ -15,4 +16,3 @@ class SearchResult:
     score: float
     lexical_score: float
     semantic_score: float
-

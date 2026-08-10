@@ -48,4 +48,5 @@ def main() -> None:
     print("\nRetrieved sources:")
     for source in sources:
         print(f"- [{source.document.id}] {source.document.title} ({source.score:.3f})")
-
+        if source.document.source_url:
+            print(f"  Public reference: {source.document.source_url}")

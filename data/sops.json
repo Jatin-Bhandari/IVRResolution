@@ -34,5 +34,81 @@
     "title": "Update address and KYC details",
     "category": "account maintenance",
     "content": "Explain the accepted proof-of-address documents and direct the customer to secure document upload or a branch. Do not accept identity documents through email or chat. Confirm that review typically completes within two business days after valid documents are received."
+  },
+  {
+    "id": "UK-CURRENT-001",
+    "title": "Current-account overdraft and financial difficulty",
+    "category": "current accounts and overdrafts",
+    "content": "Ask whether the customer is already in arrears or expects difficulty meeting an upcoming payment. Use an income-and-expenditure assessment only through the approved secure journey. Explain available support without pressure, consider appropriate forbearance, and signpost free debt advice where helpful. Do not promise a particular arrangement or credit-file outcome; route the case to the financial-support team for an individual assessment.",
+    "source_url": "https://handbook.fca.org.uk/handbook/CONC/7/3.html"
+  },
+  {
+    "id": "UK-FRAUD-APP-001",
+    "title": "Suspected authorised push-payment scam",
+    "category": "fraud and scams",
+    "content": "Treat the report as urgent. Check whether any payment is still pending, secure digital access where compromise is suspected, attempt payment recovery through the approved fraud workflow, and capture the payment route, date, amount, beneficiary, and scam narrative. Explain that reimbursement eligibility depends on the payment route, date, circumstances, and current rules. Do not promise reimbursement or discourage a claim. Give the fraud-case reference and route immediate safety concerns to the specialist team.",
+    "source_url": "https://www.fca.org.uk/consumers/fraudulent-payments"
+  },
+  {
+    "id": "UK-PAYMENT-001",
+    "title": "Faster Payment sent to the wrong account",
+    "category": "UK payments",
+    "content": "Confirm the payment date, amount, beneficiary name, and destination sort code plus only the last four digits of the account number. Determine whether the customer made an error or was deceived. Submit a recovery request promptly using the approved payments workflow. Explain that recovery is not guaranteed and never advise the customer to contact a suspected fraudster. Route suspected deception to the fraud process.",
+    "source_url": "https://www.fca.org.uk/consumers/fraudulent-payments"
+  },
+  {
+    "id": "UK-DD-001",
+    "title": "Direct Debit amount or collection disputed",
+    "category": "Direct Debits",
+    "content": "Check the originator, collection date, amount, and whether the debit is pending or completed. If the customer says the collection was incorrect, explain the Direct Debit Guarantee and use the approved indemnity-claim journey where it applies. Cancelling a mandate does not settle any underlying contract with the originator. Do not promise a refund until eligibility checks are complete."
+  },
+  {
+    "id": "UK-SAVINGS-ISA-001",
+    "title": "Cash ISA withdrawal and allowance impact",
+    "category": "savings and ISAs",
+    "content": "Check the product terms, including withdrawal restrictions or charges, before giving process guidance. Explain that replacing a withdrawal in the same tax year without using more allowance depends on whether the ISA is flexible. Lifetime ISA withdrawals follow different rules and may incur a government withdrawal charge. Do not provide tax advice; direct the customer to current official guidance for allowance questions.",
+    "source_url": "https://www.gov.uk/individual-savings-accounts/withdrawing-your-money"
+  },
+  {
+    "id": "UK-CREDIT-001",
+    "title": "Credit-card or personal-loan repayment difficulty",
+    "category": "consumer credit",
+    "content": "Ask whether the customer has missed a payment or expects to miss one. Explore support needs and affordability through the approved process, allow reasonable time for information, and refer for tailored forbearance. Explain potential consequences before an arrangement is accepted and signpost free debt advice when appropriate. Never tell the customer to prioritise unsecured credit over essential bills or priority debts.",
+    "source_url": "https://handbook.fca.org.uk/handbook/CONC/7/3.html"
+  },
+  {
+    "id": "UK-MORTGAGE-001",
+    "title": "Mortgage payment difficulty or expected shortfall",
+    "category": "mortgages",
+    "content": "Encourage early contact even if no payment has yet been missed. Record the customer's circumstances and route them to a trained mortgage-support colleague for an affordability assessment and tailored options. Explain that simply discussing support does not itself affect the credit file, but an agreed payment change or missed payment may do so. Do not recommend a specific variation before the regulated assessment is complete.",
+    "source_url": "https://www.fca.org.uk/consumers/financial-impact-rising-costs-living/support-mortgages-interest-rates"
+  },
+  {
+    "id": "UK-COMPLAINT-001",
+    "title": "Register and acknowledge a formal complaint",
+    "category": "complaints",
+    "content": "Recognise dissatisfaction even if the customer does not use the word complaint. Record the issue, desired resolution, accessibility needs, and relevant dates; give a complaint reference and explain the response route. Do not state a universal deadline because some payment-service complaints have shorter time limits. If the applicable final-response deadline passes, or the customer remains dissatisfied after the final response, explain the right to contact the Financial Ombudsman Service.",
+    "source_url": "https://www.financial-ombudsman.org.uk/consumers/complaints-can-help/expect/time-limits"
+  },
+  {
+    "id": "UK-VULNERABILITY-001",
+    "title": "Recognise and support a customer in vulnerable circumstances",
+    "category": "customer support and accessibility",
+    "content": "Acknowledge the customer's situation with empathy and ask what adjustment would help. Check existing support needs so the customer does not have to repeat sensitive information. Offer appropriate channel, pace, communication, third-party-support, or accessibility adjustments within policy. Record only relevant information with the customer's knowledge and use the specialist-support route when needs cannot be met in the standard journey.",
+    "source_url": "https://www.fca.org.uk/firms/treating-vulnerable-consumers-fairly"
+  },
+  {
+    "id": "UK-BEREAVEMENT-001",
+    "title": "Notify the bank that a customer has died",
+    "category": "bereavement",
+    "content": "Respond sensitively, minimise repetition, and check whether the caller needs an accessibility or communication adjustment. Record the notification and route it to the specialist bereavement team. Explain which evidence may be required based on the account and estate, but do not demand all documents before recording the death notification. Do not disclose account information until the caller's authority has been established.",
+    "source_url": "https://www.fca.org.uk/publications/good-and-poor-practice/delivering-vulnerable-customers"
+  },
+  {
+    "id": "UK-POA-001",
+    "title": "Attorney or authorised third party needs account support",
+    "category": "third-party access",
+    "content": "Identify the type and scope of authority recorded for the third party before discussing account information or accepting instructions. Once authority is verified, provide support appropriate to that authority and the customer's needs. If the authority is absent, restricted, disputed, or unclear, do not act on the instruction; explain the approved registration or specialist-review route.",
+    "source_url": "https://www.fca.org.uk/publications/multi-firm-reviews/retail-banks-treatment-customers-vulnerable-circumstances-multi-firm-review"
   }
 ]

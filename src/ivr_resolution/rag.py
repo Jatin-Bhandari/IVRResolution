@@ -30,6 +30,11 @@ class IVRResolver:
         results = self.retriever.search(query)
         context = "\n\n".join(
             f"[{item.document.id}] {item.document.title}\n{item.document.content}"
+            + (
+                f"\nPublic reference: {item.document.source_url}"
+                if item.document.source_url
+                else ""
+            )
             for item in results
         )
         response = self.client.responses.create(
@@ -68,4 +73,3 @@ class IVRResolver:
 def load_documents(path: Path) -> list[Document]:
     payload = json.loads(path.read_text(encoding="utf-8"))
     return [Document(**item) for item in payload]
-

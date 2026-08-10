@@ -15,6 +15,21 @@ The bank is intentionally anonymised. No customer data, confidential process mat
 
 The included current-account, card, cash-machine, payment, digital-banking, and KYC SOPs are fictional examples. They must not be treated as the policy of any real financial institution.
 
+## UK portfolio coverage
+
+The knowledge base contains 17 compact documents covering representative UK retail-banking journeys:
+
+| Portfolio area | Example call reasons |
+| --- | --- |
+| Current accounts | Overdraft difficulty, address changes, cash-machine disputes |
+| Cards and payments | Lost cards, declines, Direct Debits, Faster Payments, APP scams |
+| Savings | Cash ISA withdrawals and flexible-ISA considerations |
+| Lending | Credit-card, personal-loan, and mortgage payment difficulty |
+| Servicing | Digital access, complaints, bereavement, third-party authority |
+| Customer support | Vulnerability, accessibility, and specialist escalation |
+
+Several records include a `source_url` to current public guidance from the FCA, GOV.UK, or the Financial Ombudsman Service. Those links supply regulatory context; the operational steps remain synthetic and require review by the bank's legal, compliance, fraud, product, and operations owners before any real use.
+
 ## Solution flow
 
 1. Receive the caller's transcribed query from an IVR or agent desktop.
